@@ -1,0 +1,15 @@
+{
+  "name": "havuz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Yerel referans ve içerik panosu: link önizleme, marka kasası, paylaşım masası, Instagram profil simülasyonu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.2"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "deneme": "HAVUZ_VERI=./deneme-veri PORT=4521 node server.js"
+  }
+}

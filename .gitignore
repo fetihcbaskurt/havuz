@@ -1,0 +1,9 @@
+# Kişisel veri: asla depoya girmez
+data/
+deneme-veri/
+
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
